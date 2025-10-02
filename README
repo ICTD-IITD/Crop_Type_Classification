@@ -1,0 +1,13 @@
+# Crop Type Mapping for India
+
+## Overview
+This repository is a placeholder for an ongoing research project at the Information and Communication Technology for Development (ICTD) Lab, IIT-Delhi, focusing on developing practical and scalable crop type classifiers for India. The project leverages remote sensing and machine learning to develop scalable solutions that can be deployed over Google Earth Engine.
+
+## Status
+The project is currently in progress, and code/datasets are not yet public due to ongoing research and confidentiality requirements. Upon completion, this repository will host open-source tools and documentation.
+
+## My Role
+As a PhD candidate and project contributor, I am developing machine learning models using Google Earth Engine, Python, and Sentinel/Landsat data.
+
+## Contact
+For inquiries, contact Chahat Bansal at chahat.del@gmail.com. Updates will be shared post-publication.
